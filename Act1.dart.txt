@@ -1,0 +1,12 @@
+// void main() {
+//   String greeting = "Alice";
+//   print("Welcome, $greeting!");
+// }
+
+void main() {
+  dynamic greeting = "Alice";
+  greeting = 25;
+  print("Welcome, $greeting!");
+}
+
+// Explanation: The dynamic type is a special type that tells the compiler to defer type checking until runtime. It's useful when you don't know the type in advance.
